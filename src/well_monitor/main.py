@@ -1,22 +1,27 @@
-﻿from well_monitor import __version__
+"""Консольный прототип мониторинга скважины."""
 
-WELL_NAME = "Скважина № 101"
-FIELD_NAME = "Учебное месторождение"
-DEPTH_M = 2850
-DAILY_RATE_T = 12.5
-WELL_STATUS = "В работе"
+from well_monitor import __version__
+from well_monitor.config import (
+    DAILY_RATE_T,
+    DEPTH_M,
+    FIELD_NAME,
+    PROJECT_NAME,
+    WELL_ID,
+)
 
 
-def main():
-    print("ПАСПОРТ НЕФТЯНОЙ СКВАЖИНЫ")
-    print("-" * 32)
-    print(f"Проект: Well Monitor v{__version__}")
-    print(f"Название: {WELL_NAME}")
+def print_well_card() -> None:
+    """Выводит карточку технологического объекта."""
+    print("=" * 42)
+    print(f"{PROJECT_NAME} v{__version__}")
+    print("КАРТОЧКА ТЕХНОЛОГИЧЕСКОГО ОБЪЕКТА")
+    print("=" * 42)
+    print(f"Идентификатор: {WELL_ID}")
     print(f"Месторождение: {FIELD_NAME}")
-    print(f"Глубина: {DEPTH_M} м")
-    print(f"Дебит: {DAILY_RATE_T} т/сут")
-    print(f"Статус: {WELL_STATUS}")
+    print(f"Глубина:       {DEPTH_M} м")
+    print(f"Дебит:         {DAILY_RATE_T} т/сут")
+    print("=" * 42)
 
 
 if __name__ == "__main__":
-    main()
+    print_well_card()

@@ -1,5 +1,5 @@
-﻿[project]
-name = "well-monitor-basic"
+[project]
+name = "well-monitor-advanced"
 version = "0.1.0"
-description = "Учебный проект мониторинга нефтяной скважины"
+description = "Учебный проект мониторинга нефтяной скважины (расширенный трек)"
 requires-python = ">=3.11"
